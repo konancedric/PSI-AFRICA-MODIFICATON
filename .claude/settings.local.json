@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan migrate:*)",
+      "Bash(php artisan tinker:*)",
+      "Bash(php artisan db:show:*)",
+      "Bash(php artisan migrate:status:*)",
+      "Bash(php artisan:*)"
+    ]
+  }
+}
